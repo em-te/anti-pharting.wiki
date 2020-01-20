@@ -1,1 +1,1 @@
-Welcome to the anti-pharting wiki!
+Learn about [[Coordinated Pharting Attack Vectors|Pharting]].
