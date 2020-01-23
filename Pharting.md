@@ -8,7 +8,7 @@ People usually arrive at a pharting website by clicking on a link in an email, i
 
 The website when accessed will be able to know the visitors email address because it was embedded in the link that was used to access that website.
 
-# Social Engineering
+# Gaining Trust
 
 The website will use information from that email address to make it look legitimate through a number of techniques:
 
@@ -23,3 +23,13 @@ Most anti-pharting tools rely on detecting email addresses embedded in links and
 Some company administrators may lock down external links and prevent users from navigating to them.
 
 People can detect pharting attacks on their own by exercising caution and checking the URL of the website to see if it legitimate.
+
+# Comparison with Spear Phishing
+
+Pharting and Spear Phishing share the common theme of gaining trust through the parading of shared secrets.
+
+Spear Phishing has a much higher chance of fooling people because it involves personal details that the person would not believe a regular criminal would be able to obtain.
+
+However the fact that Spear Phishing requires personal details to work, it can only target a smaller audience that the criminal already knows.
+
+Pharting only uses the person's email address, which is already known, therefore there is no restriction on who it can target. However pharting is not as sophisticated as spear phishing, therefore it will have a lower success rate than spear phishing.
