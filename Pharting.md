@@ -30,6 +30,6 @@ Pharting and Spear Phishing share the common theme of gaining trust through the 
 
 Spear Phishing has a much higher chance of fooling people because it involves personal details that the person would not believe a regular criminal would be able to obtain.
 
-However the fact that Spear Phishing requires personal details to work, it can only target a smaller audience that the criminal already knows.
+However the fact that Spear Phishing requires personal details to work means it can only target a much smaller audience that the criminal already knows.
 
-Pharting only uses the person's email address, which is already known, therefore there is no restriction on who it can target. However pharting is not as sophisticated as spear phishing, therefore it will have a lower success rate than spear phishing.
+Pharting only uses the person's email address, which is already known, therefore there is no restriction on who it can target. However pharting is not as sophisticated, therefore it will have a lower success rate than spear phishing.
