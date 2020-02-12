@@ -16,6 +16,12 @@ The website will use information from that email address to make it look legitim
 * The website may show an icon from the authority that issued that email address, by using the favicon of the website which can be accessed from a universal location (http://_microsoft.com_/favicon.ico).
 * The website may use public WHOIS records to look up the company name of the company that the domain is issued to and display the company name on the website.
 
+# Example Screenshot
+
+This screenshot of a phart attack website with email address can fool users into believing that they have visited this website before:
+
+![Pharting Screenshot](https://addons.cdn.mozilla.net/user-media/previews/full/230/230165.png?modified=1577786418)
+
 # Anti-Pharting Tools
 
 Most anti-pharting tools rely on detecting email addresses embedded in links and using heuristics to determine whether the link is a pharting attempt or a legitimate link.
