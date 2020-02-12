@@ -1,6 +1,6 @@
 # What is Pharting?
 
-Pharting is a form of social engineering criminals use to trick people into believing a fraudulent website is a legitimate website by using the person's email address as a trusted element on the fraudulent website.
+Pharting is a form of social engineering/confidence trick criminals use to trick people into believing a fraudulent website is a legitimate website by using the person's email address as a trusted element on the fraudulent website.
 
 # Attack Vectors
 
