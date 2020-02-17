@@ -15,6 +15,7 @@ The website will use information from that email address to make it look legitim
 * The website may show "_Welcome back, alice_@_microsoft.com_".
 * The website may show an icon from the authority that issued that email address, by using the favicon of the website which can be accessed from a universal location (http://_microsoft.com_/favicon.ico).
 * The website may use public WHOIS records to look up the company name of the company that the domain is issued to and display the company name on the website.
+* The website may pull your public profile from Gravatar (if you have a Gravatar account) associated with your email address which can contain your publicized telephone number, name, avatar image, IM accounts, etc.
 
 # Example Screenshot
 
