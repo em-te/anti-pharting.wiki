@@ -19,7 +19,7 @@ The website will use information from that email address to make it look legitim
 
 # Example Screenshot
 
-This screenshot of a phart attack website with email address can fool users into believing that they have visited this website before:
+This screenshot of a phart attack website with email address can fool users into believing that they have visited this website before. Notice how the address bar reveals that the user is not really on the Yahoo website:
 
 ![Pharting Screenshot](https://addons.cdn.mozilla.net/user-media/previews/full/230/230165.png?modified=1577786418)
 
